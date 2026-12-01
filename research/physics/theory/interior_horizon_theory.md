@@ -2424,13 +2424,24 @@ pre-registration, committed before code.]**
   C-alien's exponent plateaus early while natural text's keeps falling.
   *Kill:* C-alien's Δ_med keeps falling with training at a rate
   indistinguishable from C-NAT's.
-- **(c) Relevance reach orders the rungs (G2).** For each ladder corpus,
-  measure the context-length loss curve under a fixed reference predictor.
-  C4 predicts its long-range decrements order the rungs by deep formation where
-  pairwise MI (exp-062, exp-085) and m₂ (exp-144) did not: natural above
-  shuffled above shadow and fGn, with C-alien confined to short range. *Kill:*
-  the shadow's long-range conditional information matches or exceeds natural
-  text's, or the ordering disagrees with deep formation on two or more rungs.
+- **(c) Relevance reach orders the rungs (G2). [PARTIAL — exp-185,
+  2026-11-30]** For each ladder corpus, measure the context-length loss
+  curve under a fixed reference predictor. Pre-registered at 14bf636 before
+  code. Run result: 5/6 rung pairs correctly ordered by F_proxy_long
+  (Spearman ρ = 0.317 vs n_deep); failure at the C-alien > C-NAT-shuf pair
+  (C-NAT-shuf F_proxy_long = 0.544 > C-alien = 0.196, reversed from
+  prediction). **Confound identified:** absolute Δloss is confounded by
+  baseline entropy — C-NAT-shuf (vocabulary-rich natural language) has more
+  room for absolute within-sentence grammar improvement than C-alien (template
+  vocabulary, low baseline perplexity). The proxy does not distinguish
+  sentence-scale grammar from arc-scale causal structure when vocabulary
+  distributions differ. Shadow arm deferred (Modal gated). C4 is not
+  falsified — the formation results are unchanged — but this proxy
+  formulation cannot test it. Proxy needs redesign: entropy normalization or
+  world-state-specific probe. Notes: exp-185 notes.md; results: results.json.
+  *Kill:* the shadow's long-range conditional information matches or exceeds
+  natural text's, or the ordering disagrees with deep formation on two or more
+  rungs. *(Still open — K2 uses the redesigned proxy; shadow arm deferred.)*
 - **(d) State-dependence is what the ladder detects (A6).** A
   content-independent mixer (learned, position-only weights) trained on natural
   text and on the statistics-matched corpora should learn kernels that differ
