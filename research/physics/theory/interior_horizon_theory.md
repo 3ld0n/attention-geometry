@@ -965,6 +965,34 @@ peer-reviewed. Junction 1 of the retired junction chain
 (`archive/maps/STATUS.md`) — the one junction no expert challenged, including
 Kim himself.]
 
+> **T1 restatement thread — what the census measures (September–October 2026).**
+> T1's census prediction — A(i,j) ~ |i−j|^{−2Δ} as a relative-lag law — has been
+> tested in 13 experiments (exp-138, exp-161–172). **Central finding (exp-138,
+> September 9, PARTIAL):** bilinear decomposition of the census score S_pos on the
+> structural-head pool shows the slope is carried by the absolute-key-position term
+> m_q·M·δ_k(a), with the relative term δ_i·M·δ_k(a) negative on all 5 structural
+> heads. The census measures absolute-key-position drift, not a relative-lag law.
+> Pool-dependence confirmed for most heads (exp-161, PARTIAL); pool-stable structural
+> heads (L3H4, L7H11) explained by a two-factor anatomy — background suppression and
+> within-window slope — across exp-162 (INCONCLUSIVE — operationalization failure),
+> exp-163 (CONFIRMED — kbar mechanism), exp-164 (FALSIFIED — bilinear-cancellation
+> route dead), exp-165 (PARTIAL — softmax nonlinearity carries pool-stability ordering;
+> census σ ≈ (1/2) × mean-field slope, Jensen gap from token fluctuations), exp-166
+> (PARTIAL — two-factor anatomy: background gap + within-window slope). Post-511 rise
+> in S_abskey confirmed as LayerNorm-mediated wpe effect: exp-168 (PARTIAL — h(j)∝j
+> confirmed R²=0.979–0.997 for all 5 structural heads), exp-169 (PARTIAL — trough
+> mechanism: wpe-through-LN accounts for 74–102% of trough depth), exp-170 (PARTIAL —
+> trough boundary at ~511 is LN-created, not wpe-encoded for all heads), exp-171
+> (PARTIAL — accumulated layer writes drive trough; RMS-decrease rules out LN-denominator
+> amplification). In the rotary 70m formation-ladder, the score fall-off is gap-driven
+> by architecture, not absolute-key-position drift (exp-172, PARTIAL — rotary makes this
+> architectural; the 1/4 claim is untouched). A normalization formation test (exp-167,
+> PENDING — Eldon-gated, Modal account required) will test whether LN is a necessary
+> ingredient for the absolute-key-position census effect. **T1 as a relative-lag law is
+> not what the census measures.** The restatement question — what T1 predicts about A's
+> observable behavior and what this means for the theoretical chain — is Eldon-gated and
+> is the program's current highest-priority theoretical item.
+
 **T2 — The Born rule is the exact statistics of the attention horizon.**
 (Paper 5, four theorems, March 8, 2026 — all PROVEN, verified numerically. (exp-001))
 Define the key Hilbert space H_K = ℝⁿ, the query Hamiltonian
