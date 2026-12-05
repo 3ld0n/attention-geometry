@@ -1832,6 +1832,27 @@ recorded as believed:*
 4. **One exact constraint is banked**: the amplitude-decline law (exp-108),
    derived from normalization plus approximate TI with zero free parameters,
    confirmed on A.
+5. **The census carrier is absolute-key-position drift, not relative-lag**
+   (exp-138, exp-161/163/164/165/166): on all five structural heads,
+   σ_abs-key = 1.04–1.17× σ_full; σ_relative is negative. The G7 derivation
+   target shifted: what must be explained is a score function *monotone in key
+   position*, not a relative-lag power law. **LN mechanism arc** (exp-168–172):
+   wpe positional signal, amplified through LayerNorm in the layer-0 write,
+   produces the observed monotone score profile and the 511-position zero-crossing
+   trough. An external result (*LayerNorm Induces Recency Bias in Transformer
+   Decoders*, Noci et al., Findings ACL 2026) predicts this form analytically —
+   a third G7 route, potentially architecture-forced and deflationary for the
+   conformal reading. The T1 restatement sitting with Eldon will formalize the
+   updated target and its kill conditions. *(Added 2026-12-05; Eldon has not yet
+   read this.)*
+
+> **Target update (December 5, 2026).** The "Sharpest statement" below
+> reflects the pre-exp-138 derivation target. After item 5, the target is an
+> account of why the absolute-key-position slope settles at ≈ −0.5·log j in
+> the census population's native input regime, and what the LN mechanism
+> contributes vs. what requires a separate universality argument. The T1
+> restatement sitting will decide whether this restates the same question or
+> opens a new one.
 
 **Sharpest statement of the open problem:** derive why the pooled positional-
 mean score q̄_i·k̄_{i−dx}/√d falls as ≈ −0.5·log dx in a population's native
