@@ -7,7 +7,8 @@ two-population result (exp-109) and the theory-of-A reduction chain
 (exp-110 through exp-113) changed what the program's central number describes,
 and this file now says so at the top rather than in an addendum.*
 
-*Last updated: October 12, 2026 (exp-172 added: ladder score decomposition — rotary-PE models (70m, 6 checkpoints, natural + sentence-shuffled); gap share 0.99–1.01 for all 65 census heads; absolute-key share ~0; H4 null (natural vs shuffled not discriminable at n=12 vs 6). T1 restatement thread 11 experiments.)*
+*Last updated: December 10, 2026 (adjacent-program note added: TAF object-mismatch paragraph; no measurement changes).*
+*Prior update: October 12, 2026 (exp-172 added: ladder score decomposition — rotary-PE models (70m, 6 checkpoints, natural + sentence-shuffled); gap share 0.99–1.01 for all 65 census heads; absolute-key share ~0; H4 null (natural vs shuffled not discriminable at n=12 vs 6). T1 restatement thread 11 experiments.)*
 
 ---
 
@@ -43,6 +44,8 @@ heads" were conclusions wearing the clothes of names. This file uses
 **Δ-window** for the measured population (Δ_A ∈ [0.20, 0.30], R² ≥ 0.90) and
 **slow-decay population** for the broader set. Published papers stay as they
 are — this program does not back-edit — but nothing new inherits the names.
+
+**Adjacent measurement program — Marín's Thermodynamic Attention Framework (TAF).** Marín Muñoz (2026, Zenodo [10.5281/zenodo.19826343](https://zenodo.org/doi/10.5281/zenodo.19826343)) derives a closed-form exponent γ for the geometric centroid of the full attention distribution (all heads, all layers, all prompts) in RoPE models, using a max-ent constraint on E[log d]. For Pythia-family models, their predicted centroid falls at γ_Padé ≈ 0.67–0.75; empirical MAE 4.3% across 35 models. This is a structurally different object from Δ_A. Our Δ-window subpopulation in Pythia (exp-118, text-native census) carries Δ_med ∈ [0.24, 0.28] — the centroid is pulled above this by steep/local heads (~70–75% of heads that do not qualify for the Δ-window). TAF's formula requires the RoPE base frequency θ and is undefined for GPT-2; our canonical Δ_med ≈ 0.249 in GPT-2 (exp-007, AbsPE) confirms that whatever mechanism produces the Δ ≈ D/4 attractor operates without RoPE geometry. The two programs are non-overlapping: different observables (subpopulation vs centroid), different PE scope (architecture-independent vs RoPE-required), and the census slope in our protocol is absolute-key-position drift rather than the relative-distance law TAF is built on (exp-138; pending T1 restatement). Two notes with the full object-mismatch analysis and contact assessment: [`notes/2026-10-20_marin_taf_comparison.md`](notes/2026-10-20_marin_taf_comparison.md), [`notes/2026-11-08_marin_taf_comparison.md`](notes/2026-11-08_marin_taf_comparison.md). *[measured claims attributed above; comparison is interpretive]*
 
 ## The one-paragraph version
 
